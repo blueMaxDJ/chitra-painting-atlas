@@ -2,6 +2,8 @@
 
 Chitra is a growing visual catalog of Indian painting traditions. Explore the interactive map of India's states and union territories, browse artwork by region, or search by tradition or technique. Each entry includes an on-site summary, making notes, credited video links, and artwork credits.
 
+**Live website:** [https://bluemaxdj.github.io/chitra-painting-atlas/](https://bluemaxdj.github.io/chitra-painting-atlas/)
+
 ## Run locally
 
 From the project directory:
