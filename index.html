@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf6ee">
+  <meta name="description" content="Explore India's painting traditions, from Gond and Warli to Madhubani, Kalamkari and beyond.">
+  <title>Chitra — The Indian Painting Atlas</title>
+  <link rel="icon" href="assets/rosette.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m15.4 15.4 4.1 4.1"/></symbol>
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M4.5 12h14m-5.5-5.5 5.5 5.5-5.5 5.5"/></symbol>
+    <symbol id="icon-diagonal" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"/></symbol>
+    <symbol id="icon-down" viewBox="0 0 24 24"><path d="M12 4.5v15m-5.5-5.5 5.5 5.5 5.5-5.5"/></symbol>
+    <symbol id="icon-left" viewBox="0 0 24 24"><path d="m14.5 6-6 6 6 6"/></symbol>
+    <symbol id="icon-right" viewBox="0 0 24 24"><path d="m9.5 6 6 6-6 6"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="icon-pin" viewBox="0 0 24 24"><path d="M18 10c0 4.6-6 9.5-6 9.5s-6-4.9-6-9.5a6 6 0 1 1 12 0Z"/><circle cx="12" cy="10" r="1.7"/></symbol>
+    <symbol id="icon-play" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="4"/><path d="m10 9 5 3-5 3Z"/></symbol>
+  </svg>
+  <a class="skip-link" href="#collection">Skip to the collection</a>
+  <header class="site-header" id="top">
+    <div class="shell header-layout">
+      <a class="brand" href="#top" aria-label="Chitra home">
+        <img src="assets/rosette.svg" alt="" width="42" height="42">
+        <span><span class="brand-name">Chitra</span><span class="brand-note">THE INDIAN PAINTING ATLAS</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#collection" aria-current="location">Collection</a>
+        <a href="#regions">India map</a>
+        <a href="#about">About</a>
+      </nav>
+      <button class="search-trigger" id="open-search" type="button" aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K">
+        <svg class="icon" aria-hidden="true"><use href="#icon-search"/></svg>
+        <span>Search</span><kbd aria-hidden="true">Ctrl K</kbd>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><img src="assets/rosette.svg" alt="" width="19" height="19"> AN ATLAS OF INDIAN ART</p>
+        <h1 id="hero-title">A land painted<br><em>in stories.</em></h1>
+        <p class="intro">From the forests of Gondwana to the courts of Rajasthan, discover India through its living traditions of painting.</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#collection">Explore the collection <svg class="icon" aria-hidden="true"><use href="#icon-down"/></svg></a>
+          <a class="text-link" href="#regions">Explore the map <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
+        </div>
+      </div>
+      <figure class="feature" aria-label="Featured painting traditions">
+        <div class="feature-frame">
+          <div class="frame-inner">
+            <button type="button" class="feature-image-button" id="feature-open" aria-label="Explore Gond Painting">
+              <img id="feature-image" src="assets/art/gond-hero.webp" alt="Patterned deer, birds and trees in a Gond painting" width="1600" height="946" fetchpriority="high">
+            </button>
+            <span class="feature-corner top-left" aria-hidden="true"></span>
+            <span class="feature-corner top-right" aria-hidden="true"></span>
+            <span class="feature-corner bottom-left" aria-hidden="true"></span>
+            <span class="feature-corner bottom-right" aria-hidden="true"></span>
+          </div>
+        </div>
+        <figcaption class="feature-caption">
+          <div class="feature-legend" aria-live="polite">
+            <span id="feature-number">01 / 03</span>
+            <div class="feature-text">
+              <p id="feature-title">Gond Painting</p>
+              <p id="feature-location">MADHYA PRADESH, CENTRAL INDIA</p>
+            </div>
+          </div>
+          <div class="feature-controls" aria-label="Featured painting controls">
+            <button type="button" id="feature-prev" aria-label="Previous featured painting"><svg class="icon" aria-hidden="true"><use href="#icon-left"/></svg></button>
+            <button type="button" id="feature-next" aria-label="Next featured painting"><svg class="icon" aria-hidden="true"><use href="#icon-right"/></svg></button>
+          </div>
+        </figcaption>
+      </figure>
+    </section>
+
+    <div class="ornament-rule shell" aria-hidden="true"><span></span><img src="assets/rosette.svg" alt="" width="24" height="24"><span></span></div>
+
+    <section class="collection shell" id="collection" aria-labelledby="collection-title">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span> THE LIVING ARCHIVE</p>
+          <h2 id="collection-title">Explore the art forms</h2>
+        </div>
+        <p>Wall paintings, sacred scrolls and court miniatures: find a tradition and look closer.</p>
+      </div>
+      <div class="gallery-toolbar">
+        <div class="filters" id="filters" role="group" aria-label="Filter by region"></div>
+        <p class="result-count" id="result-count" role="status"></p>
+      </div>
+      <div class="active-search" id="active-search" hidden>
+        <p id="active-search-label"></p>
+        <button id="clear-search" type="button">Clear search <svg class="icon" aria-hidden="true"><use href="#icon-close"/></svg></button>
+      </div>
+      <div class="gallery" id="gallery"></div>
+      <div class="empty-state" id="empty-state" hidden>
+        <h3>No matching traditions</h3>
+        <p>Try a different search or browse the full collection.</p>
+        <button class="outline-button" type="button" id="reset-gallery">Reset the collection</button>
+      </div>
+      <div class="more-row" id="more-row" hidden>
+        <button class="outline-button" type="button" id="show-more">Show more traditions <svg class="icon" aria-hidden="true"><use href="#icon-down"/></svg></button>
+      </div>
+      <noscript><p>Enable JavaScript to search and explore the painting atlas.</p></noscript>
+    </section>
+
+    <section class="regions-section" id="regions" aria-labelledby="regions-title">
+      <div class="shell">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> THE REGIONAL INDEX</p>
+            <h2 id="regions-title">Explore the map of India</h2>
+          </div>
+          <p>Select a state or union territory to see the painting traditions in this collection.</p>
+        </div>
+        <div class="map-layout">
+          <figure class="map-figure">
+            <div class="map-surface">
+              <svg class="india-map" id="india-map" viewBox="0 0 540 565" role="group" aria-labelledby="map-title" aria-describedby="map-guide">
+                <title id="map-title">Interactive map of Indian states and union territories</title>
+                <g id="map-shapes"></g>
+              </svg>
+              <div class="map-north" aria-hidden="true">N <svg class="icon up"><use href="#icon-down"/></svg></div>
+              <a class="map-results-link text-link" href="#map-panel">See selected place <svg class="icon" aria-hidden="true"><use href="#icon-down"/></svg></a>
+              <div class="map-legend" aria-hidden="true"><span></span> Featured in Chitra</div>
+            </div>
+            <figcaption class="map-credit">Approximate boundaries adapted from <a href="https://www.geoboundaries.org/api/current/gbOpen/IND/ADM1/" target="_blank" rel="noopener noreferrer">geoBoundaries / DataMeet</a> · <a href="https://creativecommons.org/licenses/by/2.5/in/" target="_blank" rel="noopener noreferrer">CC BY 2.5 IN</a></figcaption>
+          </figure>
+          <div class="map-panel" id="map-panel">
+            <label for="state-select">State or union territory</label>
+            <select id="state-select"></select>
+            <p id="map-guide" class="sr-only">Use arrow keys to move alphabetically between places, then press Enter or Space to select. You can also use the state or union territory list.</p>
+            <div class="map-selection" aria-live="polite">
+              <h3 id="map-state-name"></h3>
+              <p id="map-result-count"></p>
+            </div>
+            <ul id="map-results" class="map-results"></ul>
+            <p id="map-empty" hidden>No entries from this place yet. Try a highlighted state or browse the full collection.</p>
+          </div>
+        </div>
+        <div class="region-index">
+          <p class="eyebrow">BROWSE THE GALLERY BY REGION</p>
+          <div class="region-links" id="region-links"></div>
+        </div>
+      </div>
+    </section>
+    <section class="about-section shell" id="about" aria-labelledby="about-title">
+      <img src="assets/rosette.svg" alt="" width="54" height="54">
+      <p class="eyebrow">ABOUT CHITRA</p>
+      <h2 id="about-title">An atlas in the making</h2>
+      <p>Chitra is a growing introduction to India's painting traditions. Many cross state borders or have local names, so the map shows places associated with each entry, not exclusive origins. Open an entry for its story, making notes, videos, and artwork credits.</p>
+      <a class="text-link" href="#collection">Back to the collection <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <a class="brand" href="#top" aria-label="Chitra home">
+        <img src="assets/rosette.svg" alt="" width="34" height="34">
+        <span><span class="brand-name">Chitra</span><span class="brand-note">THE INDIAN PAINTING ATLAS</span></span>
+      </a>
+      <a class="text-link" href="#top">Back to top <svg class="icon up" aria-hidden="true"><use href="#icon-down"/></svg></a>
+    </div>
+  </footer>
+
+  <template id="card-template">
+    <article class="card">
+      <div class="card-media">
+        <img alt="" width="720" height="480" loading="lazy">
+        <span class="card-index" aria-hidden="true"></span>
+      </div>
+      <div class="card-copy">
+        <p class="card-location"><svg class="icon" aria-hidden="true"><use href="#icon-pin"/></svg><span></span></p>
+        <h3></h3>
+        <p class="card-summary"></p>
+        <span class="card-arrow" aria-hidden="true"><svg class="icon"><use href="#icon-diagonal"/></svg></span>
+      </div>
+      <button class="card-button" type="button" aria-haspopup="dialog"></button>
+    </article>
+  </template>
+
+  <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-title">
+    <div class="dialog-header">
+      <h2 id="search-title">Search the atlas</h2>
+      <button class="icon-button" type="button" data-close aria-label="Close search"><svg class="icon" aria-hidden="true"><use href="#icon-close"/></svg></button>
+    </div>
+    <form class="search-form" id="search-form" role="search">
+      <label class="sr-only" for="search-input">Search traditions, places or materials</label>
+      <svg class="icon" aria-hidden="true"><use href="#icon-search"/></svg>
+      <input id="search-input" type="search" placeholder="Try Gond, Rajasthan, or gold leaf…" autocomplete="off" autofocus>
+      <button type="submit">Search</button>
+    </form>
+    <p class="search-status" id="search-status" role="status"></p>
+    <ul class="search-results" id="search-results"></ul>
+  </dialog>
+
+  <dialog class="detail-dialog" id="detail-dialog" aria-labelledby="detail-title">
+    <button class="icon-button detail-close" type="button" data-close aria-label="Close painting details" autofocus><svg class="icon" aria-hidden="true"><use href="#icon-close"/></svg></button>
+    <div class="detail-layout">
+      <figure class="detail-art">
+        <img id="detail-image" alt="">
+        <figcaption><a id="detail-source" target="_blank" rel="noopener noreferrer"></a> · <a id="detail-license" target="_blank" rel="noopener noreferrer"></a></figcaption>
+      </figure>
+      <div class="detail-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span><span id="detail-location"></span></p>
+        <h2 id="detail-title"></h2>
+        <div class="detail-note">
+          <h3>About the tradition</h3>
+          <p id="detail-story"></p>
+        </div>
+        <div class="detail-note">
+          <h3>How it’s made</h3>
+          <p id="detail-process"></p>
+        </div>
+        <dl>
+          <dt>Materials &amp; technique</dt><dd id="detail-materials"></dd>
+          <dt>Look for</dt><dd id="detail-motifs"></dd>
+        </dl>
+        <div class="detail-videos">
+          <h3>Watch &amp; learn</h3>
+          <ul id="detail-videos"></ul>
+          <p id="detail-no-video" hidden>No verified process video has been added for this entry yet.</p>
+        </div>
+        <a class="text-link" id="detail-reading" target="_blank" rel="noopener noreferrer">Further reading <svg class="icon" aria-hidden="true"><use href="#icon-diagonal"/></svg></a>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
